@@ -52,8 +52,6 @@
   23946
  ],
  "escape.flights": [
-  67764,
-  67770,
   67773,
   67778,
   67781,
@@ -101,7 +99,9 @@
   67936,
   67939,
   67942,
-  67948
+  67948,
+  67951,
+  67954
  ],
  "escapeatx.com": [
   17294,
@@ -209,20 +209,7 @@
  ],
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=782029",
-  "https://www.fly4free.com/?p=782211",
-  "https://www.fly4free.com/?p=782424",
   "https://www.fly4free.com/?p=782433",
-  "https://www.fly4free.com/?p=782440",
-  "https://www.fly4free.com/?p=782449",
-  "https://www.fly4free.com/?p=782466",
-  "https://www.fly4free.com/?p=782474",
-  "https://www.fly4free.com/?p=782479",
-  "https://www.fly4free.com/?p=782493",
-  "https://www.fly4free.com/?p=782502",
-  "https://www.fly4free.com/?p=782509",
-  "https://www.fly4free.com/?p=782515",
-  "https://www.fly4free.com/?p=782540",
-  "https://www.fly4free.com/?p=782558",
   "https://www.fly4free.com/?p=782568",
   "https://www.fly4free.com/?p=782575",
   "https://www.fly4free.com/?p=782581",
@@ -255,17 +242,24 @@
   "https://www.fly4free.com/?p=782874",
   "https://www.fly4free.com/?p=782881",
   "https://www.fly4free.com/?p=782892",
+  "https://www.fly4free.com/?p=782894",
+  "https://www.fly4free.com/?p=782901",
   "https://www.fly4free.com/?p=782909",
+  "https://www.fly4free.com/?p=782912",
   "https://www.fly4free.com/?p=782920",
-  "https://www.fly4free.com/?p=782932"
+  "https://www.fly4free.com/?p=782924",
+  "https://www.fly4free.com/?p=782932",
+  "https://www.fly4free.com/?p=782947",
+  "https://www.fly4free.com/?p=782955",
+  "https://www.fly4free.com/?p=782963",
+  "https://www.fly4free.com/?p=782970",
+  "https://www.fly4free.com/?p=782981",
+  "https://www.fly4free.com/?p=782994",
+  "https://www.fly4free.com/?p=783003",
+  "https://www.fly4free.com/?p=783023",
+  "https://www.fly4free.com/?p=783026"
  ],
  "www.theflightdeal.com": [
-  328543,
-  328547,
-  328551,
-  328555,
-  328560,
-  328565,
   328568,
   328572,
   328576,
@@ -309,6 +303,12 @@
   328726,
   328731,
   328735,
-  328739
+  328739,
+  328744,
+  328748,
+  328752,
+  328755,
+  328759,
+  328763
  ]
 }
