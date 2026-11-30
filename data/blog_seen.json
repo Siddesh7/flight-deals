@@ -1,6 +1,5 @@
 {
  "cheapdfw.com": [
-  23730,
   23734,
   23741,
   23747,
@@ -49,7 +48,8 @@
   23933,
   23936,
   23939,
-  23946
+  23946,
+  23952
  ],
  "escape.flights": [
   67773,
@@ -209,8 +209,6 @@
  ],
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=782433",
-  "https://www.fly4free.com/?p=782592",
-  "https://www.fly4free.com/?p=782603",
   "https://www.fly4free.com/?p=782609",
   "https://www.fly4free.com/?p=782611",
   "https://www.fly4free.com/?p=782618",
@@ -257,7 +255,9 @@
   "https://www.fly4free.com/?p=783026",
   "https://www.fly4free.com/?p=783043",
   "https://www.fly4free.com/?p=783051",
-  "https://www.fly4free.com/?p=783061"
+  "https://www.fly4free.com/?p=783061",
+  "https://www.fly4free.com/?p=783097",
+  "https://www.fly4free.com/?p=783104"
  ],
  "www.theflightdeal.com": [
   328604,
