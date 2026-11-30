@@ -1,6 +1,5 @@
 {
  "cheapdfw.com": [
-  23734,
   23741,
   23747,
   23751,
@@ -49,12 +48,10 @@
   23936,
   23939,
   23946,
-  23952
+  23952,
+  23956
  ],
  "escape.flights": [
-  67773,
-  67778,
-  67781,
   67784,
   67787,
   67790,
@@ -101,7 +98,10 @@
   67942,
   67948,
   67951,
-  67954
+  67954,
+  67957,
+  67960,
+  67964
  ],
  "escapeatx.com": [
   17294,
@@ -156,7 +156,6 @@
   17534
  ],
  "escapehouston.com": [
-  29184,
   29188,
   29191,
   29199,
@@ -205,21 +204,11 @@
   29443,
   29448,
   29451,
-  29458
+  29458,
+  29462
  ],
  "https://www.fly4free.com/feed/": [
-  "https://www.fly4free.com/?p=782433",
-  "https://www.fly4free.com/?p=782609",
-  "https://www.fly4free.com/?p=782611",
-  "https://www.fly4free.com/?p=782618",
-  "https://www.fly4free.com/?p=782623",
-  "https://www.fly4free.com/?p=782624",
-  "https://www.fly4free.com/?p=782636",
-  "https://www.fly4free.com/?p=782648",
-  "https://www.fly4free.com/?p=782649",
-  "https://www.fly4free.com/?p=782663",
-  "https://www.fly4free.com/?p=782680",
-  "https://www.fly4free.com/?p=782699",
+  "https://www.fly4free.com/?p=782693",
   "https://www.fly4free.com/?p=782701",
   "https://www.fly4free.com/?p=782703",
   "https://www.fly4free.com/?p=782730",
@@ -256,25 +245,21 @@
   "https://www.fly4free.com/?p=783043",
   "https://www.fly4free.com/?p=783051",
   "https://www.fly4free.com/?p=783061",
+  "https://www.fly4free.com/?p=783085",
+  "https://www.fly4free.com/?p=783092",
   "https://www.fly4free.com/?p=783097",
-  "https://www.fly4free.com/?p=783104"
+  "https://www.fly4free.com/?p=783104",
+  "https://www.fly4free.com/?p=783114",
+  "https://www.fly4free.com/?p=783128",
+  "https://www.fly4free.com/?p=783140",
+  "https://www.fly4free.com/?p=783165",
+  "https://www.fly4free.com/?p=783187",
+  "https://www.fly4free.com/?p=783195",
+  "https://www.fly4free.com/?p=783200",
+  "https://www.fly4free.com/?p=783205",
+  "https://www.fly4free.com/?p=783210"
  ],
  "www.theflightdeal.com": [
-  328604,
-  328607,
-  328611,
-  328615,
-  328619,
-  328623,
-  328627,
-  328631,
-  328634,
-  328638,
-  328641,
-  328645,
-  328648,
-  328651,
-  328656,
   328660,
   328664,
   328668,
@@ -309,6 +294,21 @@
   328787,
   328791,
   328795,
-  328799
+  328799,
+  328802,
+  328807,
+  328810,
+  328814,
+  328818,
+  328823,
+  328827,
+  328831,
+  328835,
+  328838,
+  328842,
+  328847,
+  328851,
+  328855,
+  328859
  ]
 }
