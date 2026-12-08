@@ -52,9 +52,6 @@
   23970
  ],
  "escape.flights": [
-  67849,
-  67853,
-  67856,
   67859,
   67864,
   67867,
@@ -101,7 +98,10 @@
   68032,
   68038,
   68047,
-  68050
+  68050,
+  68054,
+  68061,
+  68065
  ],
  "escapeatx.com": [
   17299,
@@ -156,7 +156,6 @@
   17546
  ],
  "escapehouston.com": [
-  29203,
   29210,
   29212,
   29226,
@@ -205,22 +204,12 @@
   29462,
   29465,
   29471,
-  29478
+  29478,
+  29482
  ],
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=781637",
-  "https://www.fly4free.com/?p=783549",
   "https://www.fly4free.com/?p=783717",
-  "https://www.fly4free.com/?p=783746",
-  "https://www.fly4free.com/?p=783765",
-  "https://www.fly4free.com/?p=783786",
-  "https://www.fly4free.com/?p=783798",
-  "https://www.fly4free.com/?p=783807",
-  "https://www.fly4free.com/?p=783818",
-  "https://www.fly4free.com/?p=783835",
-  "https://www.fly4free.com/?p=783838",
-  "https://www.fly4free.com/?p=783845",
-  "https://www.fly4free.com/?p=783860",
   "https://www.fly4free.com/?p=783869",
   "https://www.fly4free.com/?p=783891",
   "https://www.fly4free.com/?p=783899",
@@ -249,6 +238,7 @@
   "https://www.fly4free.com/?p=784187",
   "https://www.fly4free.com/?p=784199",
   "https://www.fly4free.com/?p=784209",
+  "https://www.fly4free.com/?p=784225",
   "https://www.fly4free.com/?p=784256",
   "https://www.fly4free.com/?p=784290",
   "https://www.fly4free.com/?p=784309",
@@ -257,24 +247,19 @@
   "https://www.fly4free.com/?p=784330",
   "https://www.fly4free.com/?p=784346",
   "https://www.fly4free.com/?p=784355",
-  "https://www.fly4free.com/?p=784368"
+  "https://www.fly4free.com/?p=784358",
+  "https://www.fly4free.com/?p=784368",
+  "https://www.fly4free.com/?p=784370",
+  "https://www.fly4free.com/?p=784380",
+  "https://www.fly4free.com/?p=784388",
+  "https://www.fly4free.com/?p=784406",
+  "https://www.fly4free.com/?p=784434",
+  "https://www.fly4free.com/?p=784475",
+  "https://www.fly4free.com/?p=784487",
+  "https://www.fly4free.com/?p=784497",
+  "https://www.fly4free.com/?p=784504"
  ],
  "www.theflightdeal.com": [
-  329041,
-  329045,
-  329050,
-  329054,
-  329058,
-  329063,
-  329068,
-  329072,
-  329076,
-  329080,
-  329084,
-  329089,
-  329094,
-  329098,
-  329102,
   329106,
   329110,
   329114,
@@ -309,6 +294,21 @@
   329236,
   329240,
   329244,
-  329249
+  329249,
+  329253,
+  329257,
+  329261,
+  329265,
+  329271,
+  329275,
+  329280,
+  329284,
+  329290,
+  329294,
+  329298,
+  329304,
+  329311,
+  329315,
+  329319
  ]
 }
