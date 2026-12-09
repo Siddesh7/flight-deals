@@ -1,7 +1,5 @@
 {
  "cheapdfw.com": [
-  23757,
-  23762,
   23771,
   23781,
   23786,
@@ -49,7 +47,9 @@
   23956,
   23961,
   23964,
-  23970
+  23970,
+  23979,
+  23983
  ],
  "escape.flights": [
   67864,
@@ -210,14 +210,11 @@
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=781637",
   "https://www.fly4free.com/?p=783717",
-  "https://www.fly4free.com/?p=783955",
   "https://www.fly4free.com/?p=783962",
-  "https://www.fly4free.com/?p=783976",
-  "https://www.fly4free.com/?p=783998",
-  "https://www.fly4free.com/?p=784015",
   "https://www.fly4free.com/?p=784034",
   "https://www.fly4free.com/?p=784055",
   "https://www.fly4free.com/?p=784071",
+  "https://www.fly4free.com/?p=784083",
   "https://www.fly4free.com/?p=784111",
   "https://www.fly4free.com/?p=784127",
   "https://www.fly4free.com/?p=784136",
@@ -257,24 +254,12 @@
   "https://www.fly4free.com/?p=784530",
   "https://www.fly4free.com/?p=784537",
   "https://www.fly4free.com/?p=784543",
-  "https://www.fly4free.com/?p=784579"
+  "https://www.fly4free.com/?p=784564",
+  "https://www.fly4free.com/?p=784573",
+  "https://www.fly4free.com/?p=784579",
+  "https://www.fly4free.com/?p=784602"
  ],
  "www.theflightdeal.com": [
-  329106,
-  329110,
-  329114,
-  329119,
-  329123,
-  329127,
-  329131,
-  329135,
-  329139,
-  329143,
-  329147,
-  329151,
-  329155,
-  329159,
-  329163,
   329167,
   329171,
   329176,
@@ -309,6 +294,21 @@
   329304,
   329311,
   329315,
-  329319
+  329319,
+  329323,
+  329327,
+  329331,
+  329335,
+  329339,
+  329343,
+  329347,
+  329351,
+  329357,
+  329361,
+  329365,
+  329371,
+  329376,
+  329380,
+  329384
  ]
 }
