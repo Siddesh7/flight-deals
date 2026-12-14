@@ -1,7 +1,5 @@
 {
  "cheapdfw.com": [
-  23781,
-  23786,
   23792,
   23797,
   23800,
@@ -49,10 +47,11 @@
   23970,
   23979,
   23983,
-  23988
+  23988,
+  23991,
+  23994
  ],
  "escape.flights": [
-  67883,
   67887,
   67890,
   67893,
@@ -101,7 +100,8 @@
   68082,
   68085,
   68088,
-  68092
+  68092,
+  68096
  ],
  "escapeatx.com": [
   17299,
@@ -209,14 +209,7 @@
  ],
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=784772",
-  "https://www.fly4free.com/?p=784849",
-  "https://www.fly4free.com/?p=784884",
   "https://www.fly4free.com/?p=784899",
-  "https://www.fly4free.com/?p=784935",
-  "https://www.fly4free.com/?p=784958",
-  "https://www.fly4free.com/?p=784972",
-  "https://www.fly4free.com/?p=784973",
-  "https://www.fly4free.com/?p=784989",
   "https://www.fly4free.com/?p=784996",
   "https://www.fly4free.com/?p=785001",
   "https://www.fly4free.com/?p=785006",
@@ -257,7 +250,14 @@
   "https://www.fly4free.com/?p=785392",
   "https://www.fly4free.com/?p=785404",
   "https://www.fly4free.com/?p=785409",
-  "https://www.fly4free.com/?p=785465"
+  "https://www.fly4free.com/?p=785465",
+  "https://www.fly4free.com/?p=785511",
+  "https://www.fly4free.com/?p=785525",
+  "https://www.fly4free.com/?p=785544",
+  "https://www.fly4free.com/?p=785566",
+  "https://www.fly4free.com/?p=785573",
+  "https://www.fly4free.com/?p=785602",
+  "https://www.fly4free.com/?p=785608"
  ],
  "www.theflightdeal.com": [
   329499,
