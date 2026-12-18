@@ -52,8 +52,6 @@
   24023
  ],
  "escape.flights": [
-  67976,
-  67979,
   67983,
   67989,
   67995,
@@ -101,7 +99,9 @@
   68170,
   68173,
   68177,
-  68180
+  68180,
+  68185,
+  68188
  ],
  "escapeatx.com": [
   17308,
@@ -208,10 +208,8 @@
   29494
  ],
  "https://www.fly4free.com/feed/": [
-  "https://www.fly4free.com/?p=785261",
   "https://www.fly4free.com/?p=785617",
   "https://www.fly4free.com/?p=785655",
-  "https://www.fly4free.com/?p=785667",
   "https://www.fly4free.com/?p=785675",
   "https://www.fly4free.com/?p=785686",
   "https://www.fly4free.com/?p=785693",
@@ -257,10 +255,11 @@
   "https://www.fly4free.com/?p=786051",
   "https://www.fly4free.com/?p=786065",
   "https://www.fly4free.com/?p=786068",
-  "https://www.fly4free.com/?p=786103"
+  "https://www.fly4free.com/?p=786103",
+  "https://www.fly4free.com/?p=786114",
+  "https://www.fly4free.com/?p=786118"
  ],
  "www.theflightdeal.com": [
-  329751,
   329755,
   329759,
   329763,
@@ -309,6 +308,7 @@
   329951,
   329955,
   329959,
-  329962
+  329962,
+  329966
  ]
 }
