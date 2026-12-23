@@ -1,8 +1,5 @@
 {
  "cheapdfw.com": [
-  23832,
-  23836,
-  23839,
   23842,
   23849,
   23853,
@@ -49,12 +46,12 @@
   24023,
   24026,
   24029,
-  24032
+  24032,
+  24035,
+  24038,
+  24041
  ],
  "escape.flights": [
-  68065,
-  68071,
-  68076,
   68079,
   68082,
   68085,
@@ -101,7 +98,10 @@
   68232,
   68236,
   68239,
-  68244
+  68244,
+  68247,
+  68251,
+  68254
  ],
  "escapeatx.com": [
   17308,
@@ -208,16 +208,7 @@
   29499
  ],
  "https://www.fly4free.com/feed/": [
-  "https://www.fly4free.com/?p=786461",
-  "https://www.fly4free.com/?p=786469",
-  "https://www.fly4free.com/?p=786497",
-  "https://www.fly4free.com/?p=786511",
-  "https://www.fly4free.com/?p=786519",
-  "https://www.fly4free.com/?p=786523",
-  "https://www.fly4free.com/?p=786537",
   "https://www.fly4free.com/?p=786553",
-  "https://www.fly4free.com/?p=786562",
-  "https://www.fly4free.com/?p=786573",
   "https://www.fly4free.com/?p=786593",
   "https://www.fly4free.com/?p=786603",
   "https://www.fly4free.com/?p=786617",
@@ -257,24 +248,18 @@
   "https://www.fly4free.com/?p=787021",
   "https://www.fly4free.com/?p=787054",
   "https://www.fly4free.com/?p=787061",
-  "https://www.fly4free.com/?p=787077"
+  "https://www.fly4free.com/?p=787069",
+  "https://www.fly4free.com/?p=787077",
+  "https://www.fly4free.com/?p=787087",
+  "https://www.fly4free.com/?p=787094",
+  "https://www.fly4free.com/?p=787109",
+  "https://www.fly4free.com/?p=787119",
+  "https://www.fly4free.com/?p=787120",
+  "https://www.fly4free.com/?p=787129",
+  "https://www.fly4free.com/?p=787143",
+  "https://www.fly4free.com/?p=787188"
  ],
  "www.theflightdeal.com": [
-  330075,
-  330079,
-  330085,
-  330089,
-  330093,
-  330097,
-  330101,
-  330105,
-  330109,
-  330113,
-  330116,
-  330119,
-  330123,
-  330127,
-  330131,
   330135,
   330139,
   330143,
@@ -309,6 +294,21 @@
   330264,
   330268,
   330272,
-  330276
+  330276,
+  330280,
+  330284,
+  330288,
+  330291,
+  330295,
+  330299,
+  330303,
+  330307,
+  330311,
+  330314,
+  330318,
+  330322,
+  330327,
+  330331,
+  330335
  ]
 }
