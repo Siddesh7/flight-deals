@@ -52,13 +52,7 @@
   24057
  ],
  "escape.flights": [
-  68146,
-  68149,
-  68153,
-  68156,
   68160,
-  68163,
-  68166,
   68170,
   68173,
   68177,
@@ -101,11 +95,15 @@
   68308,
   68311,
   68314,
-  68317
+  68317,
+  68320,
+  68325,
+  68329,
+  68333,
+  68337,
+  68340
  ],
  "escapeatx.com": [
-  17308,
-  17313,
   17316,
   17320,
   17323,
@@ -153,12 +151,11 @@
   17534,
   17546,
   17557,
-  17560
+  17560,
+  17565,
+  17570
  ],
  "escapehouston.com": [
-  29242,
-  29251,
-  29255,
   29283,
   29287,
   29293,
@@ -205,14 +202,13 @@
   29494,
   29499,
   29503,
-  29506
+  29506,
+  29509,
+  29513,
+  29516
  ],
  "https://www.fly4free.com/feed/": [
-  "https://www.fly4free.com/?p=787650",
-  "https://www.fly4free.com/?p=787667",
   "https://www.fly4free.com/?p=787679",
-  "https://www.fly4free.com/?p=787680",
-  "https://www.fly4free.com/?p=787688",
   "https://www.fly4free.com/?p=787701",
   "https://www.fly4free.com/?p=787711",
   "https://www.fly4free.com/?p=787729",
@@ -250,6 +246,7 @@
   "https://www.fly4free.com/?p=788166",
   "https://www.fly4free.com/?p=788168",
   "https://www.fly4free.com/?p=788176",
+  "https://www.fly4free.com/?p=788181",
   "https://www.fly4free.com/?p=788192",
   "https://www.fly4free.com/?p=788194",
   "https://www.fly4free.com/?p=788205",
@@ -257,23 +254,12 @@
   "https://www.fly4free.com/?p=788213",
   "https://www.fly4free.com/?p=788220",
   "https://www.fly4free.com/?p=788228",
-  "https://www.fly4free.com/?p=788236"
+  "https://www.fly4free.com/?p=788236",
+  "https://www.fly4free.com/?p=788255",
+  "https://www.fly4free.com/?p=788272",
+  "https://www.fly4free.com/?p=788283"
  ],
  "www.theflightdeal.com": [
-  330511,
-  330515,
-  330519,
-  330523,
-  330527,
-  330531,
-  330536,
-  330541,
-  330545,
-  330549,
-  330554,
-  330557,
-  330562,
-  330566,
   330570,
   330574,
   330578,
@@ -309,6 +295,20 @@
   330704,
   330708,
   330712,
-  330717
+  330717,
+  330721,
+  330725,
+  330729,
+  330733,
+  330737,
+  330741,
+  330745,
+  330748,
+  330752,
+  330755,
+  330759,
+  330762,
+  330766,
+  330770
  ]
 }
