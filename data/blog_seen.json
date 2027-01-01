@@ -209,16 +209,8 @@
  ],
  "https://www.fly4free.com/feed/": [
   "https://www.fly4free.com/?p=785416",
-  "https://www.fly4free.com/?p=787898",
-  "https://www.fly4free.com/?p=787928",
-  "https://www.fly4free.com/?p=787952",
-  "https://www.fly4free.com/?p=787954",
-  "https://www.fly4free.com/?p=787963",
-  "https://www.fly4free.com/?p=787979",
   "https://www.fly4free.com/?p=787988",
   "https://www.fly4free.com/?p=787995",
-  "https://www.fly4free.com/?p=787999",
-  "https://www.fly4free.com/?p=788006",
   "https://www.fly4free.com/?p=788044",
   "https://www.fly4free.com/?p=788046",
   "https://www.fly4free.com/?p=788056",
@@ -256,14 +248,18 @@
   "https://www.fly4free.com/?p=788383",
   "https://www.fly4free.com/?p=788388",
   "https://www.fly4free.com/?p=788399",
+  "https://www.fly4free.com/?p=788406",
   "https://www.fly4free.com/?p=788430",
-  "https://www.fly4free.com/?p=788448"
+  "https://www.fly4free.com/?p=788437",
+  "https://www.fly4free.com/?p=788448",
+  "https://www.fly4free.com/?p=788455",
+  "https://www.fly4free.com/?p=788471",
+  "https://www.fly4free.com/?p=788476",
+  "https://www.fly4free.com/?p=788482",
+  "https://www.fly4free.com/?p=788487",
+  "https://www.fly4free.com/?p=788493"
  ],
  "www.theflightdeal.com": [
-  330635,
-  330639,
-  330643,
-  330647,
   330651,
   330656,
   330660,
@@ -309,6 +305,10 @@
   330815,
   330821,
   330823,
-  330826
+  330826,
+  330830,
+  330834,
+  330839,
+  330842
  ]
 }
